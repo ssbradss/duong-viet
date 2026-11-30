@@ -1,0 +1,57 @@
+.hero-concept {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  --concept-padding: clamp(.75rem, 2vw, 1.05rem);
+  padding: var(--concept-padding);
+  border: 1px solid #d9ffe147;
+  border-radius: .85rem;
+  background: linear-gradient(110deg, #102e27ed, #102e27b8);
+  color: #fff;
+  align-content: center;
+}
+.concept-toggle { position: absolute; z-index: 2; inset-block-start: var(--concept-padding); inset-inline-end: var(--concept-padding); display: grid; place-items: center; width: 2.75rem; min-height: 2.75rem; padding: 0; border: 1px solid #e0f2e65c; border-radius: .55rem; color: #effbf0; background: #163d31; }
+.concept-toggle:hover { background: #245343; }
+.concept-pause-icon { position: relative; width: .875rem; height: .875rem; }
+.concept-pause-icon::before, .concept-pause-icon::after {
+  content: '';
+  position: absolute;
+  inset-block: 0;
+  width: .25rem;
+  border-radius: .0625rem;
+  background: currentColor;
+}
+.concept-pause-icon::before { left: 0; }
+.concept-pause-icon::after { right: 0; }
+.concept-play-icon {
+  width: .75rem;
+  height: .875rem;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  transform: translateX(.0625rem);
+}
+.hero-concept-stack { display: grid; min-width: 0; }
+.hero-concept-stack > div { grid-area: 1 / 1; min-width: 0; }
+.hero-concept-measure { visibility: hidden; pointer-events: none; }
+.hero-concept h2 { min-height: 2.75rem; display: flex; align-items: center; padding-inline-end: 3.25rem; margin: .1rem 0 .44rem; color: #f4fff0; font-size: clamp(1.15rem, 2.6vw, 1.55rem); line-height: 1.2; overflow-wrap: anywhere; }
+.hero-concept-title { position: relative; width: 100%; min-width: 0; }
+.hero-concept-title-text { visibility: hidden; }
+.hero-concept-scrambled { position: absolute; inset: 0; overflow: hidden; }
+.hero-concept p { max-width: none; margin: 0; color: #e4f4e6; line-height: 1.5; overflow-wrap: anywhere; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-concept-typed[data-typing]::after {
+    display: inline-block;
+    content: '';
+    width: 2px;
+    height: .9em;
+    margin-inline-start: .14em;
+    vertical-align: -.1em;
+    background: #c7f7a0;
+    animation: concept-caret 760ms step-end infinite;
+  }
+}
+@keyframes concept-caret {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}

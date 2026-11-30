@@ -1,0 +1,30 @@
+# Dependencies and generated output
+node_modules/
+/dist/
+/dist-ssr/
+/coverage/
+
+# Local environment variables and npm logs
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.log
+npm-debug.log*
+
+# Editor and OS files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Android build files and signing credentials
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore
+*.p12
+signing-password.local

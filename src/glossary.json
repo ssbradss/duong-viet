@@ -1,0 +1,685 @@
+[
+  {
+    "category": "basic",
+    "title": "Phần đường xe chạy",
+    "detail": "Phần của đường bộ dành cho phương tiện đi lại.",
+    "memory": "Hãy nhìn mặt đường mà xe thực sự được lưu thông, rồi xác định làn nằm trong phần đó.",
+    "keywords": "mặt đường",
+    "references": [
+      {
+        "label": "Khoản 5 Điều 2 · 55/VBHN-VPQH",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+      }
+    ]
+  },
+  {
+    "category": "basic",
+    "title": "Làn đường",
+    "detail": "Một dải theo chiều dọc của phần đường xe chạy, có bề rộng đủ cho xe chạy an toàn.",
+    "memory": "Một phần đường xe chạy có thể được chia thành nhiều làn.",
+    "references": [
+      {
+        "label": "Khoản 6 Điều 2 · 55/VBHN-VPQH",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+      }
+    ]
+  },
+  {
+    "category": "basic",
+    "title": "Khổ giới hạn của đường bộ",
+    "detail": "Khoảng trống theo chiều rộng và chiều cao để xe cùng hàng hóa đi qua an toàn.",
+    "memory": "Cầu, hầm và cổng có thể giới hạn cả chiều cao lẫn chiều rộng.",
+    "references": [
+      {
+        "label": "Câu 3 · Bộ 600 câu hỏi Cục CSGT",
+        "url": "https://csgt.bocongan.gov.vn/upload/services/725823572_600%20c%C3%A2u%20h%E1%BB%8Fi%20d%C3%B9ng%20cho%20s%C3%A1t%20h%E1%BA%A1ch%20GPLX%20c%C6%A1%20gi%E1%BB%9Bi%20%C4%91%C6%B0%E1%BB%9Dng%20b%E1%BB%99.pdf"
+      }
+    ]
+  },
+  {
+    "category": "basic",
+    "title": "Dải phân cách",
+    "detail": "Phần của đường mà xe không chạy trên đó, dùng để tách hai chiều xe chạy hoặc tách phần đường dành cho các nhóm phương tiện trên cùng một chiều.",
+    "memory": "Dải phân cách giữa tách hai chiều xe chạy. Dải phân cách có loại cố định và loại di động.",
+    "references": [
+      {
+        "label": "Mục 3.15 · QCVN 41:2024/BGTVT",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53148-1-20241359-136051-2024-tt-bgtvt.pdf#page=6"
+      },
+      {
+        "label": "Điều 79 · QCVN 41:2024/BGTVT",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53148-1-20241359-136051-2024-tt-bgtvt.pdf#page=82"
+      }
+    ]
+  },
+  {
+    "category": "basic",
+    "title": "Đường hai chiều",
+    "detail": "Đường dùng chung một phần đường xe chạy cho cả chiều đi lẫn chiều về, không có dải phân cách giữa.",
+    "memory": "Sau biển báo đường hai chiều, dự kiến có xe chạy ngược hướng mình.",
+    "references": [
+      {
+        "label": "Mục 3.9 · QCVN 41:2024/BGTVT",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53148-1-20241359-136051-2024-tt-bgtvt.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "category": "basic",
+    "title": "Đường một chiều",
+    "detail": "Đường tổ chức cho xe chạy theo một hướng.",
+    "memory": "Kiểm tra mũi tên chỉ dẫn và biển cấm đi ngược chiều khi vào đường.",
+    "references": [
+      {
+        "label": "Mục 3.8 · QCVN 41:2024/BGTVT",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53148-1-20241359-136051-2024-tt-bgtvt.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "category": "basic",
+    "title": "Đường đôi",
+    "detail": "Đường có hai chiều xe chạy được phân tách bằng dải phân cách.",
+    "memory": "Đường đôi có dải phân cách tách hai chiều xe chạy. Vạch sơn giữa đường không đủ để xếp vào loại đường đôi.",
+    "references": [
+      {
+        "label": "Mục 3.10 · QCVN 41:2024/BGTVT",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53148-1-20241359-136051-2024-tt-bgtvt.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "category": "basic",
+    "title": "Đường ưu tiên",
+    "detail": "Đường có quyền đi trước khi giao với đường khác, được xác định qua báo hiệu.",
+    "memory": "Gặp biển giao với đường ưu tiên, hãy chuẩn bị giảm tốc và nhường.",
+    "references": [
+      {
+        "label": "Khoản 4 Điều 2 · 55/VBHN-VPQH",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+      }
+    ]
+  },
+  {
+    "category": "basic",
+    "title": "Đường chính và đường nhánh",
+    "detail": "Đường chính là đường bảo đảm giao thông chủ yếu trong khu vực. Đường nhánh nối vào đường chính.",
+    "memory": "Khi từ đường nhánh ra, nhường xe trên đường chính từ mọi hướng.",
+    "article": 22
+  },
+  {
+    "category": "basic",
+    "title": "Nơi đường giao nhau",
+    "detail": "Nơi các đường bộ gặp nhau trên cùng mặt bằng.",
+    "memory": "Khi quan sát sa hình, xác định tất cả nhánh đường và báo hiệu của từng nhánh.",
+    "keywords": "giao lộ ngã tư ngã ba",
+    "references": [
+      {
+        "label": "Mục 3.16 · QCVN 41:2024/BGTVT",
+        "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53148-1-20241359-136051-2024-tt-bgtvt.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "category": "basic",
+    "title": "Đường cao tốc",
+    "detail": "Đường dành cho các loại xe được phép lưu thông, có kiểm soát lối vào ra và tổ chức chạy tốc độ cao.",
+    "memory": "Tìm biển bắt đầu, biển kết thúc và biển chỉ dẫn lối ra.",
+    "article": 25,
+    "keywords": "cao toc"
+  },
+  {
+    "category": "basic",
+    "title": "Làn tăng tốc",
+    "detail": "Đoạn cho phép xe điều chỉnh tốc độ trước khi nhập vào làn đang lưu thông trên cao tốc.",
+    "memory": "Báo hiệu và nhường xe đang chạy trên cao tốc, sau đó nhập làn khi an toàn.",
+    "article": 25,
+    "keywords": "nhập làn"
+  },
+  {
+    "category": "basic",
+    "title": "Làn giảm tốc",
+    "detail": "Đoạn tách ra để xe giảm tốc khi chuẩn bị rời cao tốc.",
+    "memory": "Báo hiệu, chuyển dần sang làn sát lối ra trước khi vào làn giảm tốc.",
+    "article": 25,
+    "keywords": "ra cao tốc"
+  },
+  {
+    "category": "basic",
+    "title": "Làn dừng khẩn cấp",
+    "detail": "Làn dành cho trường hợp khẩn cấp trên cao tốc.",
+    "memory": "Nếu buộc phải dừng vì sự cố, cố gắng đưa xe vào làn dừng khẩn cấp và cảnh báo phù hợp.",
+    "article": 25
+  },
+  {
+    "category": "basic",
+    "title": "Lề đường",
+    "detail": "Phần ở sát mép phần đường xe chạy.",
+    "memory": "Khi bài thi hỏi chỗ dừng xe, phân biệt lề đường với làn xe chạy.",
+    "article": 18
+  },
+  {
+    "category": "basic",
+    "title": "Vỉa hè",
+    "detail": "Phần đường thường dành cho người đi bộ sát hai bên đường phố.",
+    "memory": "Khi lái xe ra từ cổng hoặc bãi, quan sát người đi bộ trước khi cắt qua vỉa hè.",
+    "article": 30,
+    "keywords": "hè phố"
+  },
+  {
+    "category": "basic",
+    "title": "Điểm mù",
+    "detail": "Vùng quanh xe mà người lái khó nhìn thấy trực tiếp hoặc qua gương.",
+    "memory": "Xe tải có vùng khuất lớn ở trước đầu xe, bên hông và phía sau.",
+    "article": 14
+  },
+  {
+    "category": "basic",
+    "title": "Điểm liệt trong đề lý thuyết",
+    "detail": "Câu về tình huống có nguy cơ mất an toàn giao thông nghiêm trọng. Trả lời sai làm bài thi không đạt theo cấu trúc đề trong app.",
+    "memory": "Ôn nhóm này sớm, rồi luyện lại các câu từng làm sai.",
+    "article": null,
+    "keywords": "câu liệt sát hạch"
+  },
+  {
+    "category": "vehicle",
+    "title": "Phương tiện giao thông đường bộ",
+    "detail": "Tên chung của xe cơ giới, xe thô sơ, xe máy chuyên dùng và các loại xe tương tự.",
+    "memory": "Khi đọc quy định, kiểm tra nó áp dụng cho toàn bộ phương tiện hay một nhóm xe cụ thể.",
+    "article": 34
+  },
+  {
+    "category": "vehicle",
+    "title": "Xe cơ giới",
+    "detail": "Gồm ô tô, rơ moóc và sơ mi rơ moóc do ô tô kéo, mô tô, xe gắn máy, xe bốn bánh có gắn động cơ và các xe tương tự theo luật.",
+    "memory": "Rơ moóc do ô tô kéo cũng thuộc nhóm xe cơ giới.",
+    "article": 34
+  },
+  {
+    "category": "vehicle",
+    "title": "Xe thô sơ",
+    "detail": "Gồm xe đạp, xe đạp máy, xích lô, xe lăn dùng cho người khuyết tật, xe vật nuôi kéo và xe tương tự.",
+    "memory": "Xe đạp điện đáp ứng định nghĩa xe đạp máy thuộc nhóm này.",
+    "article": 34
+  },
+  {
+    "category": "vehicle",
+    "title": "Xe máy chuyên dùng",
+    "detail": "Gồm các nhóm xe như xe máy thi công, xe máy nông nghiệp, lâm nghiệp và xe đặc chủng theo luật.",
+    "memory": "Máy xúc làm việc trên công trường là ví dụ thuộc nhóm xe máy thi công.",
+    "article": 34
+  },
+  {
+    "category": "vehicle",
+    "title": "Xe ô tô",
+    "detail": "Xe có động cơ được thiết kế chạy trên đường bộ, thuộc nhóm ô tô theo luật.",
+    "memory": "Ô tô chở người, ô tô tải và ô tô chuyên dùng có thể có yêu cầu hạng bằng khác nhau.",
+    "article": 34
+  },
+  {
+    "category": "vehicle",
+    "title": "Ô tô chở người",
+    "detail": "Ô tô có thiết kế chủ yếu để chở người.",
+    "memory": "Khi chọn hạng B, D1, D2 hay D, đếm số chỗ theo quy định và loại chỗ lái xe khỏi phép đếm.",
+    "article": 57,
+    "keywords": "xe khách xe buýt"
+  },
+  {
+    "category": "vehicle",
+    "title": "Ô tô tải",
+    "detail": "Ô tô có thiết kế dùng để chở hàng.",
+    "memory": "Xem khối lượng toàn bộ theo thiết kế để phân biệt phạm vi hạng B, C1 và C.",
+    "article": 57,
+    "keywords": "xe tải"
+  },
+  {
+    "category": "vehicle",
+    "title": "Ô tô chuyên dùng",
+    "detail": "Ô tô có thiết kế hoặc trang bị để thực hiện chức năng chuyên biệt.",
+    "memory": "Ví dụ có ô tô cứu hỏa. Xem giấy tờ kỹ thuật để xác định nhóm xe cụ thể.",
+    "article": 34
+  },
+  {
+    "category": "vehicle",
+    "title": "Ô tô đầu kéo",
+    "detail": "Ô tô được thiết kế để kéo sơ mi rơ moóc.",
+    "memory": "Khi ghép với sơ mi rơ moóc, đầu kéo chịu một phần trọng lượng của sơ mi rơ moóc.",
+    "article": 34,
+    "keywords": "container"
+  },
+  {
+    "category": "vehicle",
+    "title": "Rơ moóc",
+    "detail": "Xe được kéo, có kết cấu để phần chính trọng lượng của nó được đỡ bởi chính các trục bánh xe của nó.",
+    "memory": "Nhớ dạng rơ moóc tự đỡ trọng lượng trên bánh của nó.",
+    "article": 34,
+    "keywords": "romooc ro mooc trailer"
+  },
+  {
+    "category": "vehicle",
+    "title": "Sơ mi rơ moóc",
+    "detail": "Xe được kéo, có một phần đáng kể trọng lượng đặt lên xe đầu kéo.",
+    "memory": "Quan sát vị trí ghép đầu sơ mi rơ moóc lên đầu kéo.",
+    "article": 34,
+    "keywords": "sơ mi rơ-moóc container"
+  },
+  {
+    "category": "vehicle",
+    "title": "Xe mô tô",
+    "detail": "Xe hai hoặc ba bánh chạy bằng động cơ thuộc nhóm mô tô theo luật.",
+    "memory": "Đối với mô tô hai bánh, mốc 125 cm³ hoặc 11 kW giúp phân biệt phạm vi A1 và A.",
+    "article": 34,
+    "keywords": "xe máy mô tô điện"
+  },
+  {
+    "category": "vehicle",
+    "title": "Xe gắn máy",
+    "detail": "Xe hai hoặc ba bánh có tốc độ thiết kế tối đa 50 km/h. Nếu dùng động cơ nhiệt, dung tích tối đa 50 cm³. Nếu dùng động cơ điện, công suất tối đa 4 kW. Xe đạp máy thuộc nhóm riêng.",
+    "memory": "Xem thông số đăng ký hoặc thông số thiết kế của xe. Tên gọi «xe máy điện» chưa đủ để xác định nhóm.",
+    "article": 34,
+    "keywords": "50cc 50 cm3 4kw xe máy điện"
+  },
+  {
+    "category": "vehicle",
+    "title": "Xe đạp máy",
+    "detail": "Xe đạp có trợ lực từ động cơ. Với xe đạp điện, trợ lực ngắt khi dừng đạp hoặc đạt 25 km/h.",
+    "memory": "Nhớ mốc tốc độ ngắt trợ lực và đặc điểm vẫn có phương thức đạp.",
+    "article": 34,
+    "keywords": "xe đạp điện 25 km/h"
+  },
+  {
+    "category": "vehicle",
+    "title": "Xe chở người bốn bánh có gắn động cơ",
+    "detail": "Loại xe bốn bánh có động cơ, thiết kế để chở người và thuộc nhóm riêng theo luật.",
+    "memory": "Thường gặp như xe điện chở khách trong khu vực được phép hoạt động.",
+    "article": 34,
+    "keywords": "xe điện du lịch"
+  },
+  {
+    "category": "vehicle",
+    "title": "Xe chở hàng bốn bánh có gắn động cơ",
+    "detail": "Loại xe bốn bánh có động cơ thiết kế để chở hàng, phân loại riêng theo luật.",
+    "memory": "Phân biệt với ô tô tải dựa trên thông số và chủng loại ghi trên giấy tờ xe.",
+    "article": 34
+  },
+  {
+    "category": "vehicle",
+    "title": "Khối lượng toàn bộ theo thiết kế",
+    "detail": "Giá trị khối lượng tối đa của xe theo thiết kế, dùng làm mốc phân hạng một số giấy phép.",
+    "memory": "Khi ôn hạng B và C, dùng con số theo thiết kế trên giấy tờ xe.",
+    "article": 57,
+    "keywords": "tải trọng 3500 7500"
+  },
+  {
+    "category": "vehicle",
+    "title": "Tải trọng trục xe",
+    "detail": "Phần tải trọng của xe truyền xuống mặt đường qua một trục.",
+    "memory": "P.116 xét tải trên trục. P.115 xét trọng lượng toàn bộ xe.",
+    "article": null,
+    "keywords": "P.115 P.116 quá tải"
+  },
+  {
+    "category": "rules",
+    "title": "Thứ tự chấp hành báo hiệu",
+    "detail": "Chấp hành theo thứ tự hiệu lệnh người điều khiển giao thông, đèn tín hiệu, biển báo, rồi vạch kẻ và dấu hiệu trên mặt đường. Luật còn quy định các báo hiệu ở phía sau trong thứ tự này.",
+    "memory": "Nếu người điều khiển cho đi nhưng đèn đang đỏ, thực hiện theo hiệu lệnh của người điều khiển.",
+    "article": 11,
+    "keywords": "ưu tiên hiệu lực"
+  },
+  {
+    "category": "rules",
+    "title": "Biển tạm và biển cố định",
+    "detail": "Tại cùng một vị trí, nếu biển tạm và biển cố định có ý nghĩa khác nhau, chấp hành biển tạm.",
+    "memory": "Khu vực thi công có thể tổ chức luồng xe khác thường ngày.",
+    "article": 11
+  },
+  {
+    "category": "rules",
+    "title": "Đèn xanh",
+    "detail": "Được đi, đồng thời phải nhường người đi bộ hoặc xe lăn của người khuyết tật đang đi ở phần đường dành cho họ khi thuộc tình huống luật quy định.",
+    "memory": "Quan sát lối qua đường trước khi tiến xe, kể cả lúc được phép đi.",
+    "article": 11
+  },
+  {
+    "category": "rules",
+    "title": "Đèn vàng",
+    "detail": "Dừng trước vạch. Nếu đã ở trên hoặc đã qua vạch dừng khi tín hiệu chuyển vàng thì được đi tiếp. Đèn vàng nhấp nháy cho đi nhưng phải quan sát, giảm tốc hoặc dừng để nhường khi cần.",
+    "memory": "Phân biệt vàng sáng liên tục với vàng nhấp nháy.",
+    "article": 11
+  },
+  {
+    "category": "rules",
+    "title": "Đèn đỏ",
+    "detail": "Tín hiệu cấm đi, trừ khi có báo hiệu hoặc hiệu lệnh cho phép theo quy định.",
+    "memory": "Quan sát đèn hoặc biển riêng cho hướng rẽ trước khi quyết định.",
+    "article": 11
+  },
+  {
+    "category": "rules",
+    "title": "Chuyển làn",
+    "detail": "Đổi từ làn đang đi sang làn liền kề tại nơi cho phép. Mỗi lần chỉ chuyển một làn, có báo hiệu và bảo đảm an toàn.",
+    "memory": "Nhìn gương, kiểm tra điểm mù, bật tín hiệu và chỉ chuyển khi đủ khoảng trống.",
+    "article": 13
+  },
+  {
+    "category": "rules",
+    "title": "Vượt xe",
+    "detail": "Ở đường mỗi chiều chỉ có một làn dành cho xe cơ giới, vượt là khi xe sau di chuyển sang trái để lên trước xe phía trước. Luật quy định các trường hợp được vượt bên phải.",
+    "memory": "Đọc tình huống và xem đường có bao nhiêu làn xe cơ giới mỗi chiều.",
+    "article": 14
+  },
+  {
+    "category": "rules",
+    "title": "Chuyển hướng",
+    "detail": "Rẽ trái, rẽ phải hoặc quay đầu. Cần quan sát, giảm tốc, báo hướng rẽ và bảo đảm an toàn.",
+    "memory": "Khi rẽ, chú ý nhường người đi bộ và xe thô sơ đang qua đường.",
+    "article": 15,
+    "keywords": "xi nhan rẽ"
+  },
+  {
+    "category": "rules",
+    "title": "Lùi xe",
+    "detail": "Trước khi lùi phải quan sát hai bên và phía sau, bật tín hiệu lùi và chỉ lùi khi an toàn. Pháp luật cấm lùi ở một số vị trí.",
+    "memory": "Đường cao tốc, hầm đường bộ và nơi đường giao nhau là các vị trí cần nhớ.",
+    "article": 16
+  },
+  {
+    "category": "rules",
+    "title": "Tránh xe đi ngược chiều",
+    "detail": "Khi tránh nhau trên đường hai chiều, các xe giảm tốc và đi về bên phải theo chiều của mình.",
+    "memory": "Nơi đường hẹp chỉ đủ một xe, ưu tiên theo vị trí chỗ tránh và tình trạng đoạn dốc hoặc chướng ngại.",
+    "article": 17
+  },
+  {
+    "category": "rules",
+    "title": "Dừng xe",
+    "detail": "Xe đứng yên tạm thời trong thời gian cần thiết, chẳng hạn để đón hoặc trả người.",
+    "memory": "Phân biệt mục đích và thời gian dừng với trạng thái đỗ xe.",
+    "article": 18
+  },
+  {
+    "category": "rules",
+    "title": "Đỗ xe",
+    "detail": "Xe đứng yên không giới hạn thời gian.",
+    "memory": "Biển cấm dừng và đỗ bao hàm hai hành vi. Biển cấm đỗ tập trung vào việc đỗ xe.",
+    "article": 18,
+    "keywords": "P.130 P.131"
+  },
+  {
+    "category": "rules",
+    "title": "Nhường đường tại giao lộ",
+    "detail": "Từ đường không ưu tiên hoặc đường nhánh, nhường xe trên đường ưu tiên hoặc đường chính. Nơi không có báo hiệu vòng xuyến, nhường xe đến từ bên phải. Nơi có báo hiệu vòng xuyến, nhường xe đến từ bên trái.",
+    "memory": "Kiểm tra đèn, hiệu lệnh và biển trước khi áp dụng quy tắc bên phải hoặc bên trái.",
+    "article": 22,
+    "keywords": "vòng xuyến giao nhau"
+  },
+  {
+    "category": "rules",
+    "title": "Xe được quyền ưu tiên",
+    "detail": "Các nhóm xe được ưu tiên theo luật và phải đáp ứng điều kiện khi thực hiện quyền ưu tiên.",
+    "memory": "Khi có tín hiệu của xe ưu tiên, giảm tốc, đi sát lề phải hoặc dừng lại để nhường theo quy định.",
+    "article": 27,
+    "keywords": "cứu hỏa cứu thương"
+  },
+  {
+    "category": "rules",
+    "title": "Khoảng cách an toàn",
+    "detail": "Khoảng hở với xe trước đủ để phản ứng và dừng an toàn theo tốc độ, điều kiện đường và báo hiệu.",
+    "memory": "Tăng khoảng cách khi mưa, tầm nhìn kém hoặc mặt đường trơn.",
+    "article": 12
+  },
+  {
+    "category": "rules",
+    "title": "Nồng độ cồn",
+    "detail": "Luật cấm điều khiển phương tiện tham gia giao thông đường bộ khi trong máu hoặc hơi thở có nồng độ cồn.",
+    "memory": "Sau khi uống đồ có cồn, chọn phương án di chuyển mà bạn không phải lái xe.",
+    "article": 9,
+    "keywords": "rượu bia"
+  },
+  {
+    "category": "rules",
+    "title": "Dây đai an toàn",
+    "detail": "Người lái và người được chở trên ô tô phải thắt dây an toàn ở chỗ có trang bị dây đai khi xe tham gia giao thông.",
+    "memory": "Kiểm tra cả dây đai của hành khách phía sau trước khi chạy.",
+    "article": 10,
+    "keywords": "dây an toàn"
+  },
+  {
+    "category": "rules",
+    "title": "Vạch dừng xe",
+    "detail": "Vạch ngang xác định vị trí dừng khi có tín hiệu hoặc hiệu lệnh phải dừng.",
+    "memory": "Khi đèn đỏ, dừng trước vạch và chừa lối qua đường cho người đi bộ.",
+    "article": null,
+    "keywords": "vạch kẻ đường"
+  },
+  {
+    "category": "rules",
+    "title": "Vạch tim đường",
+    "detail": "Vạch phân chia hai chiều xe chạy, thường dùng màu vàng. Vạch đứt, liền và vạch kết hợp có ý nghĩa khác nhau.",
+    "memory": "Khi gặp vạch kết hợp, nhìn nét vạch ngay sát phía xe đang đi.",
+    "article": null,
+    "keywords": "vạch vàng vạch liền vạch đứt"
+  },
+  {
+    "category": "rules",
+    "title": "Vạch phân làn cùng chiều",
+    "detail": "Vạch phân các làn xe chạy cùng hướng, thường dùng màu trắng.",
+    "memory": "Kiểm tra nét liền hoặc nét đứt và biển theo làn trước khi đổi làn.",
+    "article": null
+  },
+  {
+    "category": "rules",
+    "title": "Biển phụ",
+    "detail": "Biển thuyết minh thêm phạm vi, hướng, thời gian, loại xe hoặc thông tin khác của biển chính. Một số biển phụ có thể dùng độc lập.",
+    "memory": "Đọc cả cụm biển để biết lệnh áp dụng cho ai và từ đâu.",
+    "article": null,
+    "keywords": "S.501 S.502"
+  },
+  {
+    "category": "rules",
+    "title": "Xử lý khi gặp tai nạn",
+    "detail": "Ưu tiên an toàn hiện trường, báo cơ quan chức năng và hỗ trợ người bị nạn trong khả năng.",
+    "memory": "Gọi 115 khi cần cấp cứu y tế và cung cấp vị trí rõ ràng.",
+    "article": 80,
+    "keywords": "sơ cứu cấp cứu"
+  },
+  {
+    "category": "tech",
+    "title": "ABS",
+    "detail": "Hệ thống chống bó cứng phanh giúp hạn chế bánh bị khóa khi phanh mạnh, hỗ trợ giữ khả năng điều hướng.",
+    "memory": "Tiếp tục giữ khoảng cách an toàn dù xe có ABS.",
+    "article": null,
+    "keywords": "phanh"
+  },
+  {
+    "category": "tech",
+    "title": "Phanh động cơ",
+    "detail": "Dùng lực hãm của động cơ để giảm tốc, thường bằng cách chọn số phù hợp.",
+    "memory": "Khi xuống dốc dài, chọn số phù hợp để hỗ trợ kiểm soát tốc độ.",
+    "article": null,
+    "keywords": "đổ đèo xuống dốc"
+  },
+  {
+    "category": "tech",
+    "title": "Ly hợp",
+    "detail": "Bộ phận nối hoặc ngắt truyền lực từ động cơ đến hộp số ở xe số sàn.",
+    "memory": "Đạp côn để ngắt truyền lực khi đổi số, nhả có kiểm soát khi khởi hành.",
+    "article": null,
+    "keywords": "côn xe số sàn"
+  },
+  {
+    "category": "tech",
+    "title": "Phanh đỗ",
+    "detail": "Hệ thống giữ xe đứng yên khi đỗ.",
+    "memory": "Khi đỗ, sử dụng phanh đỗ và chọn chế độ hộp số phù hợp với hướng dẫn của xe.",
+    "article": null,
+    "keywords": "phanh tay"
+  },
+  {
+    "category": "tech",
+    "title": "Số P, R, N, D",
+    "detail": "Trên nhiều xe tự động, P là đỗ, R là lùi, N là trung gian và D là chạy tiến.",
+    "memory": "Dừng xe hẳn trước khi chuyển giữa tiến và lùi.",
+    "article": null,
+    "keywords": "hộp số tự động"
+  },
+  {
+    "category": "tech",
+    "title": "Áp suất lốp",
+    "detail": "Áp suất khí bên trong lốp ảnh hưởng đến độ bám, ổn định và mòn lốp.",
+    "memory": "Tra áp suất khuyến nghị của nhà sản xuất và kiểm tra khi lốp nguội.",
+    "article": null,
+    "keywords": "bánh xe"
+  },
+  {
+    "category": "tech",
+    "title": "Hiện tượng trượt nước",
+    "detail": "Lốp mất tiếp xúc đáng kể với mặt đường do lớp nước chen giữa lốp và mặt đường.",
+    "memory": "Giảm tốc trước vùng đọng nước và tránh thao tác lái hoặc phanh đột ngột.",
+    "article": null,
+    "keywords": "đường trơn hydroplaning"
+  },
+  {
+    "category": "tech",
+    "title": "Đèn chiếu gần và chiếu xa",
+    "detail": "Đèn chiếu gần giúp quan sát ở tầm gần. Đèn chiếu xa tăng tầm nhìn trên đường tối và có thể làm chói người khác.",
+    "memory": "Chuyển sang chiếu gần khi gặp xe đi ngược chiều và trong các trường hợp luật yêu cầu.",
+    "article": 20,
+    "keywords": "pha cốt"
+  },
+  {
+    "category": "license",
+    "code": "A1",
+    "title": "Hạng A1",
+    "detail": "Mô tô hai bánh đến 125 cm³ hoặc đến 11 kW với động cơ điện.",
+    "memory": "Mốc nhớ: 125 cm³ / 11 kW. Không thời hạn.",
+    "article": 57,
+    "keywords": "giấy phép lái xe bằng lái"
+  },
+  {
+    "category": "license",
+    "code": "A",
+    "title": "Hạng A",
+    "detail": "Mô tô hai bánh trên 125 cm³ hoặc trên 11 kW và các xe thuộc hạng A1.",
+    "memory": "A bao gồm A1. Không thời hạn.",
+    "article": 57,
+    "keywords": "giấy phép lái xe bằng lái"
+  },
+  {
+    "category": "license",
+    "code": "B1",
+    "title": "Hạng B1",
+    "detail": "Mô tô ba bánh và xe thuộc hạng A1.",
+    "memory": "B1 cấp mới là hạng mô tô. Bằng B1 ô tô đã cấp trước 2025 có quy định chuyển tiếp. Không thời hạn.",
+    "article": 57,
+    "keywords": "giấy phép lái xe bằng lái"
+  },
+  {
+    "category": "license",
+    "code": "B",
+    "title": "Hạng B",
+    "detail": "Ô tô chở người đến 8 chỗ ngoài chỗ lái. Ô tô tải hoặc chuyên dùng đến 3.500 kg. Xe hạng B kéo rơ moóc đến 750 kg.",
+    "memory": "Mốc nhớ: 8 chỗ khách, 3.500 kg, rơ moóc 750 kg. Thời hạn 10 năm.",
+    "article": 57,
+    "keywords": "giấy phép lái xe bằng lái"
+  },
+  {
+    "category": "license",
+    "code": "C1",
+    "title": "Hạng C1",
+    "detail": "Ô tô tải hoặc chuyên dùng trên 3.500 đến 7.500 kg. Ô tô tải hạng C1 kéo rơ moóc đến 750 kg. Bao gồm xe hạng B.",
+    "memory": "Mốc nhớ: trên 3,5 đến 7,5 tấn. Thời hạn 10 năm.",
+    "article": 57,
+    "keywords": "giấy phép lái xe bằng lái"
+  },
+  {
+    "category": "license",
+    "code": "C",
+    "title": "Hạng C",
+    "detail": "Ô tô tải hoặc chuyên dùng trên 7.500 kg. Ô tô tải hạng C kéo rơ moóc đến 750 kg. Bao gồm xe hạng B và C1.",
+    "memory": "Mốc nhớ: trên 7,5 tấn. Thời hạn 5 năm.",
+    "article": 57,
+    "keywords": "giấy phép lái xe bằng lái"
+  },
+  {
+    "category": "license",
+    "code": "D1",
+    "title": "Hạng D1",
+    "detail": "Ô tô chở người từ 9 đến 16 chỗ ngoài chỗ lái, kể cả xe chở người hạng này kéo rơ moóc đến 750 kg. Bao gồm xe hạng B, C1, C.",
+    "memory": "Mốc nhớ: 9–16 chỗ khách. Thời hạn 5 năm.",
+    "article": 57,
+    "keywords": "giấy phép lái xe bằng lái"
+  },
+  {
+    "category": "license",
+    "code": "D2",
+    "title": "Hạng D2",
+    "detail": "Ô tô chở người từ 17 đến 29 chỗ ngoài chỗ lái, gồm xe buýt, kể cả xe chở người hạng này kéo rơ moóc đến 750 kg. Bao gồm B, C1, C, D1.",
+    "memory": "Mốc nhớ: 17–29 chỗ khách. Thời hạn 5 năm.",
+    "article": 57,
+    "keywords": "giấy phép lái xe bằng lái"
+  },
+  {
+    "category": "license",
+    "code": "D",
+    "title": "Hạng D",
+    "detail": "Ô tô chở người trên 29 chỗ ngoài chỗ lái hoặc xe giường nằm, kể cả xe chở người hạng này kéo rơ moóc đến 750 kg. Bao gồm B, C1, C, D1, D2.",
+    "memory": "Mốc nhớ: trên 29 chỗ khách hoặc giường nằm. Thời hạn 5 năm.",
+    "article": 57,
+    "keywords": "giấy phép lái xe bằng lái"
+  },
+  {
+    "category": "license",
+    "code": "BE",
+    "title": "Hạng BE",
+    "detail": "Xe ô tô thuộc hạng B kéo rơ moóc trên 750 kg.",
+    "memory": "B + rơ moóc trên 750 kg. Thời hạn 5 năm.",
+    "article": 57,
+    "keywords": "giấy phép lái xe bằng lái"
+  },
+  {
+    "category": "license",
+    "code": "C1E",
+    "title": "Hạng C1E",
+    "detail": "Xe ô tô thuộc hạng C1 kéo rơ moóc trên 750 kg.",
+    "memory": "C1 + rơ moóc trên 750 kg. Thời hạn 5 năm.",
+    "article": 57,
+    "keywords": "giấy phép lái xe bằng lái"
+  },
+  {
+    "category": "license",
+    "code": "CE",
+    "title": "Hạng CE",
+    "detail": "Xe ô tô thuộc hạng C kéo rơ moóc trên 750 kg và ô tô đầu kéo kéo sơ mi rơ moóc.",
+    "memory": "Nhớ thêm tổ hợp đầu kéo và sơ mi rơ moóc. Thời hạn 5 năm.",
+    "article": 57,
+    "keywords": "giấy phép lái xe bằng lái"
+  },
+  {
+    "category": "license",
+    "code": "D1E",
+    "title": "Hạng D1E",
+    "detail": "Xe ô tô thuộc hạng D1 kéo rơ moóc trên 750 kg.",
+    "memory": "D1 + rơ moóc trên 750 kg. Thời hạn 5 năm.",
+    "article": 57,
+    "keywords": "giấy phép lái xe bằng lái"
+  },
+  {
+    "category": "license",
+    "code": "D2E",
+    "title": "Hạng D2E",
+    "detail": "Xe ô tô thuộc hạng D2 kéo rơ moóc trên 750 kg.",
+    "memory": "D2 + rơ moóc trên 750 kg. Thời hạn 5 năm.",
+    "article": 57,
+    "keywords": "giấy phép lái xe bằng lái"
+  },
+  {
+    "category": "license",
+    "code": "DE",
+    "title": "Hạng DE",
+    "detail": "Xe ô tô thuộc hạng D kéo rơ moóc trên 750 kg và ô tô chở khách nối toa.",
+    "memory": "Nhớ thêm xe chở khách nối toa. Thời hạn 5 năm.",
+    "article": 57,
+    "keywords": "giấy phép lái xe bằng lái"
+  }
+]

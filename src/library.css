@@ -1,0 +1,38 @@
+.library-heading { margin-bottom: 1rem; }
+.library-controls { padding: 1rem; border: 1px solid var(--line); border-radius: .85rem; background: #fff; }
+.library-controls label { display: block; font-weight: 750; margin-bottom: .4rem; }
+.search-row { display: flex; align-items: center; gap: .4rem; }
+.search-row input { width: 100%; min-width: 0; min-height: 2.8rem; padding: .5rem .65rem; border: 1px solid #a8beb0; border-radius: .55rem; font: inherit; color: inherit; }
+.search-row input:focus-visible, .library-entry summary:focus-visible { outline: 3px solid #b66f13; outline-offset: 2px; }
+.filters { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .65rem; }
+.sign-filters { border-top: 1px solid var(--line); padding-top: .65rem; }
+.filter { padding: .37rem .65rem; min-height: 2.35rem; border: 1px solid var(--line); border-radius: 2rem; background: #f7faf7; color: #23493d; font-size: .875rem; }
+.filter:hover, .filter[aria-pressed="true"] { background: #dceee1; border-color: #82ab91; }
+.filter[aria-pressed="true"] { font-weight: 750; }
+.library-count { font-size: .875rem; margin: .68rem 0; }
+.library-results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; align-items: start; }
+.library-entry summary { display: flex; align-items: center; gap: .65rem; padding: .68rem .85rem; min-height: 3.65rem; cursor: pointer; list-style: none; border-radius: .85rem; }
+.library-entry summary::-webkit-details-marker { display: none; }
+.library-entry summary:hover { background: #f1f8f3; }
+.library-entry summary::after { content: '+'; margin-inline-start: auto; color: var(--green); font-size: 1.35rem; line-height: 1; }
+.library-entry[open] summary::after { content: '−'; }
+.library-entry[open] summary { background: #f1f8f3; border-radius: .85rem .85rem 0 0; }
+.entry-label { min-width: 0; }
+.entry-label small { display: block; font-size: .875rem; color: var(--muted); margin-bottom: .17rem; overflow-wrap: anywhere; }
+.entry-label strong { line-height: 1.35; }
+.sign-thumb { width: 3.2rem; height: 3.2rem; flex: 0 0 auto; object-fit: contain; }
+.entry-body { padding: .72rem .85rem .85rem; overflow-wrap: anywhere; }
+.entry-body p { margin: 0 0 .65rem; }
+.entry-body .memory { background: #eef6ee; color: #305842; padding: .55rem .65rem; border-radius: .45rem; }
+.memory strong { margin-right: .2em; }
+.entry-source { font-size: .875rem; }
+.sign-figures { display: grid; justify-items: start; gap: .45rem; margin: .65rem 0; }
+.sign-figures a { display: block; max-width: 100%; }
+.sign-figures img { display: block; max-width: 100%; max-height: 360px; object-fit: contain; border: 1px solid var(--line); border-radius: .4rem; }
+.library-more { display: block; margin: .8rem auto 0; }
+@media (max-width: 700px) {
+  .library-results { grid-template-columns: minmax(0, 1fr); }
+}
+
+.sign-memory { margin: .65rem 0 0; color: #305842; }
+.sign-media-note { display: block; color: var(--muted); margin-bottom: .35rem; font-size: .875rem; }
