@@ -7,12 +7,13 @@ const tones = ['#198775', '#9f653f', '#3266b0', '#7856a4', '#b94651', '#527d31']
 
 function statusOf(history, id) {
   const counts = history[id];
+  if (typeof counts?.lastCorrect === 'boolean') return counts.lastCorrect ? 'correct' : 'attempted';
   return counts?.right > 0 ? 'correct' : counts?.wrong > 0 ? 'attempted' : 'unseen';
 }
 
 const statusLabels = {
   correct: 'Đã trả lời đúng',
-  attempted: 'Đã thử, chưa đúng',
+  attempted: 'Đã trả lời sai',
   unseen: 'Chưa làm',
 };
 
@@ -65,7 +66,7 @@ export default function ProgressPreview({ profile, profileCode, history, chapter
         })}
       </div>
     </> : <>
-      <p className="preview-help">Chọn một chủ đề để mở mảnh ghép. Mỗi câu sáng sau lần trả lời đúng đầu tiên.</p>
+      <p className="preview-help">Chọn một chủ đề để mở mảnh ghép. Trạng thái mỗi câu cập nhật theo lần trả lời gần nhất.</p>
       <div className="topic-puzzle">
         {pieces.map(piece => {
           const complete = piece.correct === piece.items.length;

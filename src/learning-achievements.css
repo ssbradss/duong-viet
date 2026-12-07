@@ -1,0 +1,56 @@
+.achievements { padding: clamp(.9rem, 3vw, 1.35rem); margin: 1rem 0; }
+.achievement-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: start; gap: .45rem .9rem; margin-bottom: .8rem; }
+.achievement-heading p { margin: .3rem 0 0; }
+.achievement-title-row { display: flex; gap: .4rem; align-items: center; }
+.achievement-info { display: grid; place-items: center; width: 2rem; height: 2rem; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: #f1f8f3; color: var(--green); font-size: 1.08rem; font-weight: 750; }
+.achievement-info:hover { background: #dceee1; }
+.achievement-dialog { width: min(42rem, calc(100% - 1.5rem)); max-height: min(44rem, calc(100% - 1.5rem)); padding: 0; border: 1px solid var(--line); border-radius: .85rem; background: #fff; color: inherit; overflow: hidden; }
+.achievement-dialog[open] { display: flex; flex-direction: column; }
+.achievement-dialog::backdrop { background: #102e27a6; }
+.achievement-dialog-header { display: flex; justify-content: space-between; align-items: start; gap: .8rem; padding: .85rem 1rem; border-bottom: 1px solid var(--line); }
+.achievement-dialog-header p { margin: .25rem 0 0; font-size: .9rem; }
+.achievement-list { overflow-y: auto; overscroll-behavior: contain; padding: .8rem 1rem 1rem; }
+.achievement-list-group + .achievement-list-group { margin-top: 1rem; }
+.achievement-list-group h3 { margin: 0 0 .35rem; font-size: 1rem; }
+.achievement-list-group ul { list-style: none; margin: 0; padding: 0; }
+.achievement-list-group li { display: grid; grid-template-columns: 2rem minmax(0, 1fr) auto; gap: .5rem; align-items: center; padding: .45rem 0; border-top: 1px solid var(--line); }
+.achievement-list-group small { display: block; color: var(--muted); margin-top: .12rem; }
+.achievement-list-status { color: var(--muted); font-size: .8rem; text-align: right; }
+.achievement-list-group .medal-earned .achievement-list-status { color: var(--green); font-weight: 700; }
+@media (max-width: 420px) {
+  .achievement-list-group li { grid-template-columns: 2rem minmax(0, 1fr); gap: .15rem .5rem; }
+  .achievement-list-status { grid-column: 2; text-align: left; }
+}
+.achievement-medals { display: flex; flex-wrap: wrap; gap: .25rem; padding: 0; margin: 0; list-style: none; }
+.medal-group-start { position: relative; padding-inline-start: .55rem; }
+.medal-group-start::before { content: ''; position: absolute; inset-block: .45rem; inset-inline-start: .12rem; width: 1px; background: #afc2b6; }
+.medal-button { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; padding: 0; border: 1px solid var(--line); border-radius: .4rem; background: #f5f7f6; }
+.medal-button:hover, .medal-button[aria-describedby] { border-color: #80a994; background: #ecf5ef; }
+.medal-emblem { --medal-light: #e4e9e6; --medal-edge: #aebbb3; --medal-ink: #46574e; --medal-ribbon: #87928b; position: relative; isolation: isolate; display: grid; place-items: center; width: 2rem; height: 2rem; }
+.medal-shape { position: relative; display: grid; place-items: center; width: 1.1rem; height: 1.1rem; border: 1px solid var(--medal-edge); border-radius: 50%; background: var(--medal-light); color: var(--medal-ink); font-size: .67rem; font-weight: 850; line-height: 1; }
+
+.medal-silver .medal-emblem::before { content: ''; position: absolute; inset: .12rem .62rem auto; height: .7rem; background: linear-gradient(90deg, var(--medal-ribbon) 35%, var(--medal-light) 36% 64%, var(--medal-ribbon) 65%); clip-path: polygon(0 0, 100% 0, 68% 100%, 32% 100%); }
+.medal-silver .medal-shape { translate: 0 .22rem; width: 1.22rem; height: 1.32rem; border: 2px solid var(--medal-edge); border-radius: .24rem .24rem 52% 52%; background: linear-gradient(135deg, #fff, var(--medal-light) 65%); box-shadow: inset 0 0 0 1px #fff9; }
+
+.medal-gold .medal-emblem::before { content: ''; position: absolute; inset: 1.02rem .35rem .1rem; background: var(--medal-ribbon); clip-path: polygon(16% 0, 84% 0, 100% 100%, 73% 82%, 58% 100%, 50% 60%, 42% 100%, 27% 82%, 0 100%); }
+.medal-gold .medal-emblem::after { content: ''; position: absolute; z-index: -1; inset: .15rem .16rem .25rem; background: var(--medal-edge); clip-path: polygon(50% 0, 62% 11%, 78% 5%, 84% 22%, 98% 27%, 94% 44%, 100% 50%, 94% 60%, 98% 75%, 82% 79%, 77% 96%, 62% 92%, 50% 100%, 38% 92%, 23% 96%, 18% 79%, 2% 75%, 6% 60%, 0 50%, 6% 44%, 2% 27%, 16% 22%, 22% 5%, 38% 11%); }
+.medal-gold .medal-shape { translate: 0 -.05rem; width: 1.28rem; height: 1.28rem; border: 2px double var(--medal-edge); background: radial-gradient(circle at 35% 20%, #fff8, transparent 67%), var(--medal-light); box-shadow: 0 0 0 1px var(--medal-light); font-size: .78rem; }
+
+.medal-diamond .medal-emblem::before { content: ''; position: absolute; inset: .06rem; border: 1px solid var(--medal-edge); border-radius: 50%; box-shadow: inset 0 0 0 2px #fff9; background: radial-gradient(circle, #fff 8%, var(--medal-light) 76%); }
+.medal-diamond .medal-emblem::after { content: '✦'; position: absolute; top: -.04rem; right: .02rem; color: var(--medal-ink); font-size: .68rem; line-height: 1; text-shadow: 0 0 2px #fff, 0 0 3px #fff; }
+.medal-diamond .medal-shape { --gem-outline: polygon(21% 4%, 79% 4%, 100% 35%, 50% 100%, 0 35%); isolation: isolate; width: 1.52rem; height: 1.3rem; padding-bottom: .12rem; border: 0; border-radius: 0; clip-path: var(--gem-outline); background: var(--medal-edge); font-size: .84rem; }
+.medal-diamond .medal-shape::before { content: ''; position: absolute; z-index: -1; inset: 1.5px; clip-path: var(--gem-outline); background: conic-gradient(from 146deg at 50% 36%, var(--medal-light) 0deg 35deg, #fff 36deg 67deg, var(--medal-edge) 68deg 106deg, var(--medal-light) 107deg 168deg, #fff 169deg 213deg, var(--medal-light) 214deg 272deg, var(--medal-edge) 273deg 312deg, #eaf8ff 313deg); }
+.medal-crown .medal-emblem::before { content: ''; position: absolute; inset: .06rem; border: 1px solid var(--medal-edge); border-radius: 50%; background: radial-gradient(circle, #fff, var(--medal-light)); box-shadow: inset 0 0 0 2px #fff9; }
+.medal-crown .medal-shape { --crown-outline: polygon(0 18%, 26% 46%, 50% 0, 74% 46%, 100% 18%, 88% 83%, 86% 100%, 14% 100%, 12% 83%); isolation: isolate; width: 1.67rem; height: 1.23rem; padding-top: .26rem; border: 0; border-radius: 0; clip-path: var(--crown-outline); background: var(--medal-edge); }
+.medal-crown .medal-shape::before { content: ''; z-index: -1; position: absolute; inset: 2px; clip-path: var(--crown-outline); background: linear-gradient(150deg, #fff, var(--medal-light) 49%, var(--medal-edge) 70%, var(--medal-light) 75%); }
+.medal-earned.medal-crown { background: #fcf4ff; border-color: #bd9adc; }
+.medal-earned.medal-crown .medal-emblem { --medal-light: #ffe184; --medal-edge: #a77520; --medal-ink: #664187; }
+.medal-earned.medal-crown .medal-emblem::before { border-color: #a57dcc; background: radial-gradient(circle, #fff7d9, #e2c2f5); box-shadow: inset 0 0 0 2px #fff9, 0 0 .4rem #e2c2f5; }
+.achievement-tooltip { position: fixed; z-index: 20; display: grid; gap: .15rem; padding: .55rem .65rem; border-radius: .45rem; background: #183d33; color: #fff; box-shadow: 0 .25rem .8rem #103b3233; font-size: .82rem; line-height: 1.35; pointer-events: none; }
+.achievement-tooltip span { color: #e0eee6; }
+.medal-earned.medal-bronze .medal-emblem { --medal-light: #edd1b6; --medal-edge: #a8724a; --medal-ink: #713e20; }
+.medal-earned.medal-silver .medal-emblem { --medal-light: #d6e9fa; --medal-edge: #809dbc; --medal-ink: #2b4b69; --medal-ribbon: #698db8; }
+.medal-earned.medal-gold .medal-emblem { --medal-light: #ffe483; --medal-edge: #b87910; --medal-ink: #664807; --medal-ribbon: #a34b34; }
+.medal-earned.medal-diamond { background: #e9faff; border-color: #85c5d8; }
+.medal-earned.medal-diamond .medal-emblem { --medal-light: #9aeafa; --medal-edge: #4a98bd; --medal-ink: #174975; }
+.medal-earned.medal-diamond .medal-emblem::before { box-shadow: inset 0 0 0 2px #fff9, 0 0 .4rem #81d9f5; }

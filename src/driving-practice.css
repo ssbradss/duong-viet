@@ -1,0 +1,66 @@
+.driving-pick, .driving-sim { max-width: 49rem; margin: 0 auto; }
+.sim-intro { padding: clamp(1rem, 3vw, 1.75rem); border-radius: .9rem; background: #103b32; color: #fff; }
+.sim-intro h1 { display: flex; align-items: center; gap: .65rem; flex-wrap: wrap; }
+.sim-intro .nav-beta { padding: .28rem .48rem; margin: 0; border: 1px solid #9bcbab; border-radius: .35rem; color: #e1f8df; font-size: .73rem; letter-spacing: 0; }
+.sim-intro p { margin: 0; color: #e3f2e9; }
+.sim-vehicle-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+.sim-vehicle-list li { display: flex; }
+.sim-pick-card { width: 100%; min-height: 6.25rem; padding: .62rem; display: flex; align-items: center; gap: .8rem; }
+.sim-pick-card strong, .sim-pick-card small { display: block; }
+.sim-pick-card small { margin-top: .2rem; color: var(--muted); line-height: 1.35; }
+.sim-pick-art { width: 3.75rem; min-height: 4.85rem; flex: none; display: grid; place-items: center; border-radius: .52rem; background: #2d4740; }
+.sim-pick-art .sim-vehicle { scale: .76; }
+.sim-page-actions { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin: .15rem 0 .65rem; }
+.sim-page-actions .back-control { margin: 0; }
+.sim-dashboard { display: flex; align-items: stretch; flex-wrap: wrap; gap: .38rem; margin-bottom: .48rem; }
+.sim-dashboard > div { flex: 1 1 auto; display: grid; gap: .15rem; min-width: 4.25rem; padding: .38rem .55rem; color: #e9f5ed; background: #163c33; border-radius: .48rem; font-size: .85rem; }
+.sim-dashboard span { font-size: .72rem; color: #d2eadc; }
+.sim-dashboard .sim-speed { display: block; white-space: nowrap; }
+.sim-speed strong { font-size: 1.25rem; font-variant-numeric: tabular-nums; }
+.sim-speed span { display: block; margin-top: .08rem; }
+.sim-dashboard .sim-stalled { color: #ffd3ad; }
+.sim-road { position: relative; isolation: isolate; overflow: hidden; height: clamp(9rem, 31vw, 14rem); border: 1px solid #577369; border-radius: .72rem; background:
+  repeating-linear-gradient(0deg, #0000 0 39px, #bddbc917 39px 40px, #0000 40px 120px) 0 var(--road-scroll),
+  linear-gradient(90deg, #3e624b 0 12%, #66756d 12% 15%, #344640 15% 85%, #66756d 85% 88%, #3e624b 88%); }
+.sim-curb { position: absolute; inset: 0 15%; border-inline: 2px solid #d2dad1; }
+.sim-lane { position: absolute; inset: 0 calc(50% - 1px); background: repeating-linear-gradient(0deg, #ead588 0 28px, #0000 28px 60px) 0 var(--road-scroll); }
+.sim-track-label { position: absolute; bottom: .55rem; left: .65rem; color: #f5f9ef; font-size: .58rem; font-weight: 750; letter-spacing: .13em; }
+.sim-car-position { position: absolute; top: 57%; }
+.sim-vehicle { position: relative; display: block; isolation: isolate; width: 29px; height: 63px; }
+.sim-vehicle > span { position: absolute; display: block; }
+.sim-vehicle-body { inset: 8% 17%; border: 1px solid #132e26; border-radius: 38% 38% 30% 30%; background: var(--vehicle-color); box-shadow: 0 3px 5px #12241fac; }
+.sim-vehicle-cabin { inset: 28% 24% 18%; border-radius: 40% 40% 30% 30%; background: linear-gradient(#496a64, #172b29); }
+.sim-vehicle-front { top: 4%; left: 19%; right: 19%; height: 11%; border-radius: 40%; background: #ffedb3; box-shadow: 0 -1px 4px #fff4c07a; }
+.sim-vehicle-tail { bottom: 6%; left: 25%; right: 25%; height: 7%; border-radius: 30%; background: #9f3835; }
+.sim-vehicle .sim-brake-light { background: #ff695e; box-shadow: 0 1px 5px #ff695e; }
+.sim-vehicle .sim-reverse-light { background: linear-gradient(90deg, #fff 0 25%, #e64b44 25% 75%, #fff 75%); }
+.vehicle-underbone::before, .vehicle-motorcycle::before, .vehicle-scooter::before { content: ''; position: absolute; z-index: -1; inset: 0 36%; border-radius: 35%; background: #1a2323; }
+.vehicle-underbone::after, .vehicle-motorcycle::after, .vehicle-scooter::after { content: ''; position: absolute; z-index: -1; inset: 19% 0 auto; height: 4px; border-radius: 2px; background: #121f1d; }
+.vehicle-motorcycle { width: 34px; }
+.vehicle-motorcycle .sim-vehicle-body { inset-inline: 17%; }
+.vehicle-motorcycle .sim-vehicle-cabin { top: 46%; }
+.vehicle-scooter .sim-vehicle-body { inset-inline: 9%; border-radius: 46% 46% 33% 33%; }
+.vehicle-manual-car, .vehicle-automatic-car { width: 37px; height: 71px; }
+.vehicle-manual-car::before, .vehicle-automatic-car::before { content: ''; position: absolute; z-index: -1; inset: 15% 0; border-radius: 20%; background: #172421; }
+.vehicle-manual-car .sim-vehicle-body, .vehicle-automatic-car .sim-vehicle-body { inset: 1% 8%; border-radius: 23% 23% 19% 19%; }
+.vehicle-manual-car .sim-vehicle-cabin, .vehicle-automatic-car .sim-vehicle-cabin { inset: 23% 16% 23%; border-radius: 25%; border-block: 5px solid #294741; background: color-mix(in srgb, var(--vehicle-color) 65%, #3b5b51); }
+.vehicle-manual-car .sim-vehicle-front, .vehicle-automatic-car .sim-vehicle-front { height: 7%; background: linear-gradient(90deg, #ffedb3 0 29%, transparent 29% 71%, #ffedb3 71%); box-shadow: none; }
+.vehicle-automatic-car .sim-vehicle-cabin { top: 19%; bottom: 16%; }
+.sim-lesson, .sim-controls { margin-top: .56rem; padding: .8rem; }
+.sim-lesson-progress { display: flex; gap: .65rem; align-items: center; color: #31584a; font-size: .82rem; font-weight: 700; }
+.sim-lesson-progress progress { width: min(9rem, 55%); height: .55rem; accent-color: #227052; }
+.sim-lesson h2 { margin-top: .3rem; }
+.sim-lesson p, .sim-feedback { margin: .25rem 0 0; font-size: .88rem; }
+.sim-switches, .sim-gears { display: flex; flex-wrap: wrap; gap: .38rem; }
+.sim-gears { margin-top: .58rem; }
+.sim-gears button { min-width: 2.35rem; min-height: 2.38rem; border-radius: .42rem; border: 1px solid #bbcdc2; font-weight: 750; color: #24473b; background: #f2f7f3; }
+.sim-gears button[aria-pressed="true"], .sim-switches button[aria-pressed="true"] { background: #d8ecdf; border-color: #73a88b; }
+.sim-sliders { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; margin-top: .6rem; }
+.sim-slider { display: grid; align-content: start; padding: .48rem .55rem; min-width: 0; border: 1px solid var(--line); border-radius: .45rem; background: #f7faf7; font-size: .86rem; }
+.sim-slider > span { display: flex; justify-content: space-between; gap: .3rem; }
+.sim-slider output { font-variant-numeric: tabular-nums; color: var(--green); }
+.sim-slider input { width: 100%; min-height: 1.7rem; margin: 0; accent-color: #227052; }
+.sim-slider small { font-size: .72rem; color: var(--muted); }
+.sim-feedback { padding-top: .3rem; min-height: 2.15rem; }
+.driving-sim .footnote { margin: .65rem 0 0; }
+@media (max-width: 560px) { .sim-vehicle-list { grid-template-columns: 1fr; } }

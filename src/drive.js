@@ -93,7 +93,11 @@ export function recordAnswers(progress, items, answers) {
     if (answers[q.id] === undefined) continue;
     const previous = history[q.id] ?? { right: 0, wrong: 0 };
     const correct = answers[q.id] === q.answer;
-    history[q.id] = { right: previous.right + Number(correct), wrong: previous.wrong + Number(!correct) };
+    history[q.id] = {
+      right: previous.right + Number(correct),
+      wrong: previous.wrong + Number(!correct),
+      lastCorrect: correct,
+    };
   }
   return { ...progress, questions: history };
 }
