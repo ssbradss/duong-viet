@@ -1,114 +1,127 @@
-package vn.duongviet.app;
+package vn.duongviet.onlaixe;
 
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.graphics.Color;
 import android.net.Uri;
-import android.os.Build;
 import android.os.Bundle;
-import android.view.WindowInsets;
+import android.webkit.JavascriptInterface;
 import android.webkit.WebResourceRequest;
-import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
+import android.webkit.WebChromeClient;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.Toast;
-
+import android.widget.TextView;
+import android.content.res.AssetManager;
+import android.util.Base64;
+import java.io.InputStream;
+import java.io.ByteArrayOutputStream;
 import java.io.IOException;
-import java.net.URLConnection;
 
 public final class MainActivity extends Activity {
-    private static final String ASSET_HOST = "appassets.androidplatform.net";
-    private static final String START_URL = "https://" + ASSET_HOST + "/index.html";
+    private static final String ENTRY = "https://appassets.androidplatform.net/index.html";
     private WebView webView;
 
     @Override
-    public void onCreate(Bundle state) {
-        super.onCreate(state);
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
         getWindow().setStatusBarColor(Color.rgb(16, 59, 50));
+        getWindow().setNavigationBarColor(Color.rgb(16, 59, 50));
         webView = new WebView(this);
         webView.setBackgroundColor(Color.rgb(242, 246, 243));
-        if (Build.VERSION.SDK_INT >= 35) {
-            webView.setOnApplyWindowInsetsListener((view, insets) -> {
-                android.graphics.Insets safe = insets.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout());
-                view.setPadding(safe.left, safe.top, safe.right, safe.bottom);
-                return insets;
-            });
-        }
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);
-        settings.setDomStorageEnabled(true);
         settings.setAllowFileAccess(false);
         settings.setAllowContentAccess(false);
+        settings.setBlockNetworkLoads(true);
+        webView.addJavascriptInterface(
+                new ProgressStore(getSharedPreferences("study", MODE_PRIVATE), getAssets()), "DuongVietProgress");
+        webView.setWebChromeClient(new WebChromeClient());
         webView.setWebViewClient(new WebViewClient() {
             @Override
-            public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
-                Uri uri = request.getUrl();
-                if (!isLocal(uri) || !"GET".equals(request.getMethod())) return null;
-                for (String segment : uri.getPathSegments()) {
-                    if (segment.equals(".") || segment.equals("..") || segment.contains("/") || segment.contains("\\")) return null;
-                }
-                String path = uri.getPath();
-                if (path == null || path.equals("/")) path = "/index.html";
-                try {
-                    String mime = mimeType(path);
-                    return new WebResourceResponse(mime, mime.startsWith("text/") ? "UTF-8" : null,
-                        getAssets().open(path.substring(1)));
-                } catch (IOException ignored) {
-                    return new WebResourceResponse("text/plain", "UTF-8", 404, "Not Found",
-                        java.util.Collections.emptyMap(), null);
-                }
+            public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
+                return handleNavigation(request.getUrl());
             }
 
             @Override
-            public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
-                Uri uri = request.getUrl();
-                if (isLocal(uri)) return false;
-                if (request.isForMainFrame() && "https".equals(uri.getScheme())) {
-                    try {
-                        startActivity(new Intent(Intent.ACTION_VIEW, uri));
-                    } catch (ActivityNotFoundException ignored) {
-                        Toast.makeText(MainActivity.this, "Không tìm thấy trình duyệt.", Toast.LENGTH_SHORT).show();
-                    }
-                }
-                return true;
+            @SuppressWarnings("deprecation")
+            public boolean shouldOverrideUrlLoading(WebView view, String url) {
+                return handleNavigation(Uri.parse(url));
             }
         });
         setContentView(webView);
-        if (state == null || webView.restoreState(state) == null) webView.loadUrl(START_URL);
+        try {
+            String html = new String(readAsset(getAssets(), "site/index.html"), "UTF-8");
+            webView.loadDataWithBaseURL(ENTRY, html, "text/html", "UTF-8", ENTRY);
+        } catch (IOException e) {
+            TextView error = new TextView(this);
+            error.setText("Không đọc được dữ liệu Đường Việt trong APK.");
+            setContentView(error);
+        }
+    }
+
+    private boolean handleNavigation(Uri uri) {
+        if (ENTRY.equals(uri.buildUpon().fragment(null).build().toString())) return uri.getFragment() == null;
+        if ("https".equals(uri.getScheme())) {
+            try {
+                startActivity(new Intent(Intent.ACTION_VIEW, uri));
+            } catch (ActivityNotFoundException e) {
+                Toast.makeText(this, "Không tìm thấy trình duyệt để mở tài liệu.", Toast.LENGTH_SHORT).show();
+            }
+        }
+        return true;
     }
 
     @Override
-    protected void onSaveInstanceState(Bundle state) {
-        super.onSaveInstanceState(state);
-        webView.saveState(state);
-    }
-
-    @Override
+    @SuppressWarnings("deprecation")
     public void onBackPressed() {
         if (webView.canGoBack()) webView.goBack();
         else super.onBackPressed();
     }
 
-    @Override
-    protected void onDestroy() {
-        if (webView.getParent() instanceof android.view.ViewGroup) {
-            ((android.view.ViewGroup) webView.getParent()).removeView(webView);
+    private static byte[] readAsset(AssetManager assets, String path) throws IOException {
+        try (InputStream stream = assets.open(path);
+             ByteArrayOutputStream data = new ByteArrayOutputStream()) {
+            byte[] buffer = new byte[8192];
+            int length;
+            while ((length = stream.read(buffer)) != -1) data.write(buffer, 0, length);
+            return data.toByteArray();
         }
-        webView.destroy();
-        super.onDestroy();
     }
 
-    private static boolean isLocal(Uri uri) {
-        return "https".equals(uri.getScheme()) && ASSET_HOST.equals(uri.getAuthority());
-    }
+    public static final class ProgressStore {
+        private final SharedPreferences storage;
 
-    private static String mimeType(String path) {
-        if (path.endsWith(".js")) return "text/javascript";
-        if (path.endsWith(".webp")) return "image/webp";
-        if (path.endsWith(".css")) return "text/css";
-        String type = URLConnection.guessContentTypeFromName(path);
-        return type == null ? "application/octet-stream" : type;
+        private final AssetManager assets;
+
+        ProgressStore(SharedPreferences storage, AssetManager assets) {
+            this.storage = storage;
+            this.assets = assets;
+        }
+
+        @JavascriptInterface
+        public String image(String path) {
+            if (path == null || !path.matches("(figures|signs)/[A-Za-z0-9._-]+[.]webp") || path.contains("..")) return "";
+            try {
+                return "data:image/webp;base64," + Base64.encodeToString(readAsset(assets, "site/" + path), Base64.NO_WRAP);
+            } catch (IOException e) {
+                return "";
+            }
+        }
+
+        @JavascriptInterface
+        public String read() {
+            return storage.getString("progress", "");
+        }
+
+        @JavascriptInterface
+        public void write(String progress) {
+            if (progress != null && progress.length() <= 1000000) {
+                storage.edit().putString("progress", progress).apply();
+            }
+        }
     }
 }

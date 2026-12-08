@@ -9,9 +9,11 @@ npm.cmd run dev
 
 Build bằng `npm.cmd run build`, thư mục xuất bản Netlify là `dist`.
 
-### APK cài thử
+### APK Android
 
-Trên Windows, cài JDK, Android SDK Platform 35 và Android SDK Build-Tools 35.0.1. Chạy `pwsh -File android/build-apk.ps1` hoặc truyền `-SdkRoot` nếu SDK nằm ở thư mục riêng. Kết quả là `artifacts/duong-viet-debug.apk` cho Android 8.0 trở lên. APK chứa bản web để ôn tập và lái thử offline, được ký bằng khóa debug để cài thử.
+Trên Windows, cài JDK, Android SDK Platform 35 và Android SDK Build-Tools 35.0.1. Sau khi chạy `npm.cmd ci`, dùng `pwsh -File android/build-apk.ps1 -SigningKey <keystore> -SigningPasswordFile <file-mật-khẩu>`. Truyền thêm `-SdkRoot` nếu SDK nằm ở thư mục riêng. Kết quả là APK trong `artifacts/`, với phiên bản lấy từ manifest Android.
+
+APK dùng mã ứng dụng `vn.duongviet.onlaixe` và lưu tiến độ trong cùng vùng lưu trữ với bản 1.0.1. Hãy dùng khóa ký gốc để Android chấp nhận cài đè. Nội dung web, câu hỏi và hình ảnh được đóng gói sẵn để dùng offline.
 
 ## Dữ liệu và phạm vi
 
