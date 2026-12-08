@@ -9,6 +9,10 @@ npm.cmd run dev
 
 Build bằng `npm.cmd run build`, thư mục xuất bản Netlify là `dist`.
 
+### APK cài thử
+
+Trên Windows, cài JDK, Android SDK Platform 35 và Android SDK Build-Tools 35.0.1. Chạy `pwsh -File android/build-apk.ps1` hoặc truyền `-SdkRoot` nếu SDK nằm ở thư mục riêng. Kết quả là `artifacts/duong-viet-debug.apk` cho Android 8.0 trở lên. APK chứa bản web để ôn tập và lái thử offline, được ký bằng khóa debug để cài thử.
+
 ## Dữ liệu và phạm vi
 
 - Ngân hàng 600 câu của Cục CSGT, Hà Nội 2025. `src/questions.json` chứa câu hỏi, đáp án, mã câu điểm liệt và danh sách câu theo hạng. Hình biển báo và sa hình được trích từ PDF gốc và lưu WebP trong `public/figures`.

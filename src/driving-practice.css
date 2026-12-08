@@ -12,6 +12,19 @@
 .sim-pick-art .sim-vehicle { scale: .76; }
 .sim-page-actions { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin: .15rem 0 .65rem; }
 .sim-page-actions .back-control { margin: 0; }
+.sim-page-tools { display: flex; gap: .35rem; align-items: stretch; }
+.sim-page-tools .sim-handbook-button { width: 2.7rem; display: grid; place-items: center; padding: 0; background: #edf6ef; }
+.sim-handbook { width: min(36rem, calc(100% - 1.5rem)); max-height: min(42rem, calc(100% - 1.5rem)); padding: 0; overflow: hidden; border: 1px solid var(--line); border-radius: .85rem; background: #fff; color: inherit; }
+.sim-handbook[open] { display: flex; flex-direction: column; }
+.sim-handbook::backdrop { background: #102e27a6; }
+.sim-handbook-header { display: flex; align-items: start; justify-content: space-between; gap: .75rem; padding: .85rem 1rem; border-bottom: 1px solid var(--line); }
+.sim-handbook-header p { margin: .25rem 0 0; font-size: .85rem; }
+.sim-handbook-content { padding: .85rem 1rem 1rem; overflow-y: auto; overscroll-behavior: contain; }
+.sim-handbook-content dl { display: grid; gap: .45rem; margin: 0; }
+.sim-handbook-content dl > div { padding: .55rem .65rem; border: 1px solid var(--line); border-radius: .45rem; }
+.sim-handbook-alert { margin: 0 0 .55rem; padding: .55rem .65rem; border: 1px solid #d2a55b; border-radius: .45rem; background: #fff7e6; color: #65451e; font-size: .9rem; }
+.sim-handbook-content dt { font-weight: 750; }
+.sim-handbook-content dd { margin: .15rem 0 0; color: var(--muted); font-size: .9rem; line-height: 1.45; }
 .sim-dashboard { display: flex; align-items: stretch; flex-wrap: wrap; gap: .38rem; margin-bottom: .48rem; }
 .sim-dashboard > div { flex: 1 1 auto; display: grid; gap: .15rem; min-width: 4.25rem; padding: .38rem .55rem; color: #e9f5ed; background: #163c33; border-radius: .48rem; font-size: .85rem; }
 .sim-dashboard span { font-size: .72rem; color: #d2eadc; }
@@ -51,6 +64,13 @@
 .sim-lesson-progress progress { width: min(9rem, 55%); height: .55rem; accent-color: #227052; }
 .sim-lesson h2 { margin-top: .3rem; }
 .sim-lesson p, .sim-feedback { margin: .25rem 0 0; font-size: .88rem; }
+.sim-checklist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .25rem .6rem; margin: .55rem 0 0; padding: 0; list-style: none; }
+.sim-checklist li { display: flex; align-items: start; gap: .35rem; border-radius: .35rem; padding: .26rem .36rem; background: #f8f4e9; color: #574726; font-size: .8rem; line-height: 1.3; }
+.sim-checklist .sim-check-done { background: #eaf5ec; color: #275943; }
+.sim-check-icon { flex: 0 0 .9rem; text-align: center; font-weight: 800; }
+.sim-completed { margin-top: .55rem; color: #31584a; font-size: .82rem; }
+.sim-completed summary { cursor: pointer; font-weight: 700; }
+.sim-completed ol { margin: .3rem 0 0; padding-inline-start: 1.25rem; }
 .sim-switches, .sim-gears { display: flex; flex-wrap: wrap; gap: .38rem; }
 .sim-gears { margin-top: .58rem; }
 .sim-gears button { min-width: 2.35rem; min-height: 2.38rem; border-radius: .42rem; border: 1px solid #bbcdc2; font-weight: 750; color: #24473b; background: #f2f7f3; }
@@ -62,5 +82,50 @@
 .sim-slider input { width: 100%; min-height: 1.7rem; margin: 0; accent-color: #227052; }
 .sim-slider small { font-size: .72rem; color: var(--muted); }
 .sim-feedback { padding-top: .3rem; min-height: 2.15rem; }
+.sim-controls-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .35rem .65rem; margin-bottom: .65rem; }
+.sim-controls-header h2 { margin: 0; }
+.sim-layout-switch { display: inline-flex; align-items: center; gap: .32rem; margin-inline-start: auto; min-height: 2.25rem; padding: .3rem .42rem; border: 1px solid #bbcdc2; border-radius: .46rem; background: #f2f7f3; color: #50685b; font-size: .73rem; white-space: nowrap; }
+.sim-layout-current { color: #163c2e; font-weight: 800; }
+.sim-layout-track { position: relative; width: 1.55rem; height: .86rem; border-radius: 1rem; background: #657c70; }
+.sim-layout-track::after { content: ''; position: absolute; width: .62rem; height: .62rem; top: .12rem; left: .12rem; border-radius: 50%; background: #fff; }
+.sim-layout-switch[aria-checked="true"] .sim-layout-track { background: #227052; }
+.sim-layout-switch[aria-checked="true"] .sim-layout-track::after { left: .81rem; }
+.sim-cockpit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr) minmax(0, 1fr); grid-template-rows: repeat(var(--cockpit-rows), minmax(5.35rem, 1fr)); align-items: center; }
+.cockpit-diagram { grid-column: 2; position: relative; align-self: stretch; min-width: 0; background: linear-gradient(90deg, #fff, #edf5ef 24% 76%, #fff); }
+.cockpit-diagram svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.cockpit-art { stroke: #2d5043; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.cockpit-body { fill: color-mix(in srgb, var(--vehicle-color) 38%, #eff7f1); }
+.cockpit-dark { fill: #36594e; }
+.cockpit-glass { fill: #d5e8df; }
+.cockpit-detail, .cockpit-wheel { fill: none; }
+.cockpit-wheel { stroke-width: 4; }
+.cockpit-bar { fill: none; stroke-width: 6; }
+.cockpit-steer { --cockpit-wire: #3b7561; }
+.cockpit-engine { --cockpit-wire: #8f5e32; }
+.cockpit-gears { --cockpit-wire: #425395; }
+.cockpit-clutch { --cockpit-wire: #704e88; }
+.cockpit-brake { --cockpit-wire: #984a4a; }
+.cockpit-parking { --cockpit-wire: #895039; }
+.cockpit-throttle { --cockpit-wire: #316a8b; }
+.cockpit-wire path { fill: none; stroke: var(--cockpit-wire); stroke-width: 1.25; vector-effect: non-scaling-stroke; }
+.cockpit-wire circle { fill: var(--cockpit-wire); stroke: white; stroke-width: 1.15; vector-effect: non-scaling-stroke; }
+.cockpit-card { min-width: 0; padding: .32rem; border: 1px solid var(--line); border-radius: .44rem; background: #f8fbf8; }
+.cockpit-side-1 { border-inline-end: 2px solid var(--cockpit-wire); }
+.cockpit-side-3 { border-inline-start: 2px solid var(--cockpit-wire); }
+.cockpit-location { display: block; margin-bottom: .15rem; color: var(--cockpit-wire); font-size: .67rem; font-weight: 750; line-height: 1.2; }
+.cockpit-card .sim-slider { padding: 0; border: 0; background: none; }
+.cockpit-card .primary, .cockpit-card .secondary { width: 100%; min-height: 2rem; padding: .25rem .15rem; font-size: .77rem; overflow-wrap: anywhere; }
+.cockpit-card button[aria-pressed="true"] { background: #d8ecdf; border-color: #73a88b; }
+.cockpit-card .sim-gears { margin: 0; gap: .19rem; }
+.cockpit-card .sim-gears button { min-width: 1.55rem; min-height: 1.6rem; padding: 0 .13rem; font-size: .78rem; }
+.cockpit-extra { margin-top: .3rem; }
+.cockpit-note { margin: .35rem 0 0; color: var(--muted); font-size: .78rem; }
 .driving-sim .footnote { margin: .65rem 0 0; }
 @media (max-width: 560px) { .sim-vehicle-list { grid-template-columns: 1fr; } }
+@media (max-width: 480px) {
+  .sim-cockpit { grid-template-columns: minmax(0, 1fr) minmax(0, 1.28fr) minmax(0, 1fr); }
+  .cockpit-card .sim-slider { font-size: .76rem; }
+  .cockpit-card .sim-slider > span { flex-wrap: wrap; line-height: 1.1; gap: .1rem .25rem; }
+  .cockpit-card .sim-slider small { font-size: .64rem; line-height: 1.25; }
+}
+@media (max-width: 360px) { .sim-checklist { grid-template-columns: 1fr; } }

@@ -21,6 +21,7 @@ Thumbs.db
 Desktop.ini
 
 # Android build files and signing credentials
+/android/.build/
 *.apk
 *.aab
 *.idsig
